@@ -1,0 +1,81 @@
+{
+  "submissions": [
+    {
+      "id": "7713",
+      "firstName": "Lakshmi",
+      "lastName": "Ganisetti",
+      "email": "lakshmivisalakshiganisetti@gmail.com",
+      "isEmployed": "No",
+      "companyName": "",
+      "jobTitle": "",
+      "newsletterSubscription": false,
+      "preferredContactMethod": "Email"
+    },
+    {
+      "id": "bb83",
+      "firstName": "Prashii",
+      "lastName": "Koppala",
+      "email": "xyz@gmail.com",
+      "isEmployed": "No",
+      "companyName": "",
+      "jobTitle": "",
+      "newsletterSubscription": false,
+      "preferredContactMethod": "Email"
+    },
+    {
+      "id": "6ea3",
+      "firstName": "Srija",
+      "lastName": "Ganja",
+      "email": "abc@gmail.com",
+      "isEmployed": "No",
+      "companyName": "",
+      "jobTitle": "",
+      "newsletterSubscription": false,
+      "preferredContactMethod": "Phone"
+    },
+    {
+      "id": "417a",
+      "firstName": "Vishnu",
+      "lastName": "ahjddf",
+      "email": "lmn@gmail.com",
+      "isEmployed": "No",
+      "companyName": "",
+      "jobTitle": "",
+      "newsletterSubscription": false,
+      "preferredContactMethod": "SMS"
+    },
+    {
+      "id": "44c8",
+      "firstName": "Lakshmi",
+      "lastName": "Ganisetti",
+      "email": "lakshmivisalakshiganisetti@gmail.com",
+      "isEmployed": "No",
+      "companyName": "",
+      "jobTitle": "",
+      "newsletterSubscription": false,
+      "preferredContactMethod": "Email"
+    },
+    {
+      "id": "2659",
+      "firstName": "abc",
+      "lastName": "def",
+      "email": "test@techzaa.in",
+      "isEmployed": "No",
+      "companyName": "",
+      "jobTitle": "",
+      "newsletterSubscription": false,
+      "preferredContactMethod": "Phone"
+    },
+    {
+      "id": "ac72",
+      "firstName": "Swathi",
+      "lastName": "Ganisetti",
+      "email": "swathiganisetti@gmail.com",
+      "isEmployed": "Yes",
+      "companyName": "THUB",
+      "jobTitle": "Engineer",
+      "newsletterSubscription": true,
+      "preferredContactMethod": "Phone"
+    }
+  ]
+}
